@@ -1,0 +1,955 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Athul Krishna | Cybersecurity Student &amp; Web Security Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Athul Krishna, a Cybersecurity Student and BCA graduate (2026) focused on web application security, vulnerability assessment, and ethical hacking."
+    />
+    <meta
+      name="keywords"
+      content="Athul Krishna, Cybersecurity Student, Web Application Security, Vulnerability Assessment, Ethical Hacking, Kali Linux, Burp Suite, Nmap, OCSP, Kerala"
+    />
+    <meta name="author" content="Athul Krishna" />
+    <meta name="theme-color" content="#04070d" />
+    <meta
+      property="og:title"
+      content="Athul Krishna | Cybersecurity Student Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Exploring the Digital World. Securing What Matters. View technical skills, cybersecurity practice labs, and MediPaw project."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Animated Background -->
+    <div class="cyber-backdrop" aria-hidden="true">
+      <div class="cyber-grid"></div>
+      <div class="ambient-glow ambient-glow--blue"></div>
+      <div class="ambient-glow ambient-glow--green"></div>
+      <canvas id="cyber-canvas"></canvas>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="navbar" class="navbar">
+      <nav class="navbar__inner container" aria-label="Primary navigation">
+        <a href="#hero" class="brand">
+          <span class="brand__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">ATHUL KRISHNA</span>
+            <span class="brand__role">Cybersecurity</span>
+          </span>
+        </a>
+
+        <div class="nav-links" id="desktop-nav">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#certifications" class="nav-link">Certifications</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+
+        <div class="navbar__actions">
+          <a
+            href="./assets/Athul_Krishna_Resume.pdf"
+            download="Athul_Krishna_Resume.pdf"
+            class="btn-resume-sm"
+          >
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" x2="12" y1="15" y2="3" />
+            </svg>
+            Resume
+          </a>
+
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg id="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+            <svg id="icon-close" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div id="mobile-menu" class="mobile-menu" hidden>
+        <div class="mobile-menu__inner">
+          <a href="#about" class="mobile-link">About</a>
+          <a href="#skills" class="mobile-link">Skills</a>
+          <a href="#projects" class="mobile-link">Projects</a>
+          <a href="#certifications" class="mobile-link">Certifications</a>
+          <a href="#education" class="mobile-link">Education</a>
+          <a href="#contact" class="mobile-link">Contact</a>
+          <a
+            href="./assets/Athul_Krishna_Resume.pdf"
+            download="Athul_Krishna_Resume.pdf"
+            class="mobile-resume-btn"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" x2="12" y1="15" y2="3" />
+            </svg>
+            Download Resume PDF
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content reveal is-visible">
+            <div class="status-pill">
+              <span class="pulse-dot" aria-hidden="true">
+                <span class="pulse-dot__ring"></span>
+                <span class="pulse-dot__core"></span>
+              </span>
+              <span>CYBERSECURITY STUDENT</span>
+            </div>
+
+            <h1 class="hero__name">ATHUL KRISHNA</h1>
+
+            <p class="hero__headline">
+              &ldquo;Exploring the Digital World. Securing What Matters.&rdquo;
+            </p>
+
+            <p class="hero__description">
+              BCA graduate with a strong interest in cybersecurity, web application security and vulnerability assessment. Passionate about ethical hacking, security research and continuous learning.
+            </p>
+
+            <div class="hero__meta">
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Eyyal, Kerala, India
+              </span>
+              <span class="meta-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                OCSP Training (In Progress)
+              </span>
+            </div>
+
+            <div class="hero__buttons">
+              <a href="#projects" class="btn btn--primary">
+                View My Projects
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+
+              <a
+                href="./assets/Athul_Krishna_Resume.pdf"
+                download="Athul_Krishna_Resume.pdf"
+                class="btn btn--blue"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" x2="12" y1="15" y2="3" />
+                </svg>
+                Download Resume
+              </a>
+
+              <a href="#contact" class="btn btn--outline">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          <!-- Interactive Terminal -->
+          <div class="hero__terminal reveal is-visible">
+            <div class="cyber-glass terminal-card">
+              <div class="terminal-card__bar">
+                <div class="terminal-dots" aria-hidden="true">
+                  <span class="dot dot--red"></span>
+                  <span class="dot dot--amber"></span>
+                  <span class="dot dot--green"></span>
+                </div>
+                <div class="terminal-card__host">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="4 17 10 11 4 5" />
+                    <line x1="12" x2="20" y1="19" y2="19" />
+                  </svg>
+                  <span>athul@kali:~</span>
+                </div>
+              </div>
+
+              <div class="terminal-tabs" role="tablist" aria-label="Terminal views">
+                <button type="button" class="terminal-tab is-active" data-terminal-tab="overview" role="tab" aria-selected="true">overview.sh</button>
+                <button type="button" class="terminal-tab" data-terminal-tab="labs" role="tab" aria-selected="false">labs.log</button>
+                <button type="button" class="terminal-tab" data-terminal-tab="contact" role="tab" aria-selected="false">contact.cfg</button>
+              </div>
+
+              <div id="terminal-body" class="terminal-body"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag"><span class="section-tag__dot"></span>01 // About Me</span>
+            <h2 class="section-title">Security-Minded BCA Graduate &amp; Aspiring Ethical Hacker</h2>
+            <p class="section-subtitle">
+              Grounded in computer applications and focused on real-world web security, vulnerability assessment, and continuous hands-on lab practice.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="cyber-glass about-card reveal">
+              <div class="about-card__head">
+                <span class="icon-box icon-box--green">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <polyline points="16 11 18 13 22 9" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="card-title">Profile Summary</h3>
+                  <p class="mono-label mono-label--blue">resume://profile-overview</p>
+                </div>
+              </div>
+
+              <p class="about-card__bio">
+                BCA graduate (2026) with a strong interest in cybersecurity and practical knowledge of web application security and vulnerability assessment. Familiar with Kali Linux, Burp Suite, Nmap, Gobuster and Nikto with hands-on experience in security labs and web application testing. Eager to apply technical skills, learn emerging security technologies and grow as a cybersecurity professional.
+              </p>
+
+              <ul class="check-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>BCA graduate (2026) with a strong interest in cybersecurity and ethical hacking.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Practical knowledge of web application security and vulnerability assessment.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Hands-on experience in controlled security labs and web application testing.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Familiar with Kali Linux, Burp Suite, Nmap, Gobuster, Nikto, Wazuh, and Splunk.</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Currently developing deeper offensive and defensive security skills through OCSP training.</span>
+                </li>
+              </ul>
+            </article>
+
+            <div class="highlights-stack">
+              <div class="cyber-glass highlight-card reveal">
+                <div class="highlight-card__top">
+                  <span class="mono-label mono-label--blue">Academic Foundation</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                </div>
+                <p class="highlight-card__value">BCA Graduate (2026)</p>
+                <p class="highlight-card__detail">Mar Osthatheos College, Perumpilavu, Kerala</p>
+              </div>
+
+              <div class="cyber-glass highlight-card reveal">
+                <div class="highlight-card__top">
+                  <span class="mono-label mono-label--blue">Core Focus</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="m10 13-2 2 2 2"/><path d="m14 17 2-2-2-2"/></svg>
+                </div>
+                <p class="highlight-card__value">Web App Security</p>
+                <p class="highlight-card__detail">Practical vulnerability assessment &amp; security testing</p>
+              </div>
+
+              <div class="cyber-glass highlight-card reveal">
+                <div class="highlight-card__top">
+                  <span class="mono-label mono-label--blue">Lab Experience</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                </div>
+                <p class="highlight-card__value">Controlled Security Labs</p>
+                <p class="highlight-card__detail">PortSwigger Web Security Academy &amp; vulnerable machines</p>
+              </div>
+
+              <div class="cyber-glass highlight-card reveal">
+                <div class="highlight-card__top">
+                  <span class="mono-label mono-label--blue">Active Training</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><path d="m10 13-2 2 2 2"/><path d="m14 17 2-2-2-2"/></svg>
+                </div>
+                <p class="highlight-card__value">OCSP (In Progress)</p>
+                <p class="highlight-card__detail">6-month program at Offenso Hackers Academy</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag"><span class="section-tag__dot"></span>02 // Technical Skills</span>
+            <h2 class="section-title">Security Tooling, Systems &amp; Core Competencies</h2>
+            <p class="section-subtitle">
+              Structured capabilities across Linux environments, reconnaissance &amp; SIEM tooling, web security testing, and analytical problem solving.
+            </p>
+          </div>
+
+          <div class="filter-bar reveal" role="group" aria-label="Filter skill categories">
+            <button type="button" class="filter-btn is-active" data-skill-filter="all">All Categories</button>
+            <button type="button" class="filter-btn" data-skill-filter="os">Operating Systems</button>
+            <button type="button" class="filter-btn" data-skill-filter="tools">Security Tools</button>
+            <button type="button" class="filter-btn" data-skill-filter="knowledge">Cybersecurity Knowledge</button>
+            <button type="button" class="filter-btn" data-skill-filter="other">Other Skills</button>
+          </div>
+
+          <div class="skills-grid">
+            <article class="cyber-glass skill-card skill-card--green reveal" data-skill-cat="os">
+              <div class="skill-card__head">
+                <span class="icon-box icon-box--green icon-box--lg">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="4 17 10 11 4 5" />
+                    <line x1="12" x2="20" y1="19" y2="19" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="skill-card__title">Operating Systems</h3>
+                  <p class="skill-card__sub">Security-focused Linux environments and command-line fundamentals</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Kali Linux</span>
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Linux Fundamentals</span>
+              </div>
+            </article>
+
+            <article class="cyber-glass skill-card skill-card--blue reveal" data-skill-cat="tools">
+              <div class="skill-card__head">
+                <span class="icon-box icon-box--blue icon-box--lg">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                    <path d="M12 8v4" />
+                    <path d="M12 16h.01" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="skill-card__title">Security Tools</h3>
+                  <p class="skill-card__sub">Reconnaissance, web proxy testing, and SIEM log analysis tools</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Burp Suite</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Nmap</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Gobuster</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Nikto</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Wazuh</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Splunk</span>
+              </div>
+            </article>
+
+            <article class="cyber-glass skill-card skill-card--green reveal" data-skill-cat="knowledge">
+              <div class="skill-card__head">
+                <span class="icon-box icon-box--green icon-box--lg">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="skill-card__title">Cybersecurity Knowledge</h3>
+                  <p class="skill-card__sub">Core security concepts, assessment methodologies, and network basics</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Vulnerability Assessment</span>
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Web Application Security Testing</span>
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Penetration Testing Concepts</span>
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Networking Fundamentals</span>
+                <span class="skill-pill skill-pill--green"><span class="pill-dot"></span>Threat Research</span>
+              </div>
+            </article>
+
+            <article class="cyber-glass skill-card skill-card--blue reveal" data-skill-cat="other">
+              <div class="skill-card__head">
+                <span class="icon-box icon-box--blue icon-box--lg">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="16" height="16" x="4" y="4" rx="2" />
+                    <rect width="6" height="6" x="9" y="9" rx="1" />
+                    <path d="M15 2v2" /><path d="M15 20v2" /><path d="M2 15h2" /><path d="M2 9h2" />
+                    <path d="M20 15h2" /><path d="M20 9h2" /><path d="M9 2v2" /><path d="M9 20v2" />
+                  </svg>
+                </span>
+                <div>
+                  <h3 class="skill-card__title">Other Skills</h3>
+                  <p class="skill-card__sub">Professional strengths supporting technical investigation and teamwork</p>
+                </div>
+              </div>
+              <div class="skill-pills">
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Analytical Problem Solving</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Troubleshooting</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Communication</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Collaboration</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Time Management</span>
+                <span class="skill-pill skill-pill--blue"><span class="pill-dot"></span>Willingness to Learn</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag"><span class="section-tag__dot"></span>03 // Projects &amp; Labs</span>
+            <h2 class="section-title">Applied Engineering &amp; Security Practice</h2>
+            <p class="section-subtitle">
+              Academic software engineering built with full testing lifecycles alongside hands-on web application security lab work.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: MediPaw -->
+            <article class="cyber-glass project-card project-card--blue reveal">
+              <div>
+                <div class="project-visual">
+                  <div class="project-visual__head">
+                    <span class="project-visual__uri">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <ellipse cx="12" cy="5" rx="9" ry="3" />
+                        <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                        <path d="M3 12a9 3 0 0 0 18 0" />
+                      </svg>
+                      stack://django-flutter-mysql
+                    </span>
+                    <span class="visual-tag visual-tag--blue">Web + Mobile</span>
+                  </div>
+                  <div class="project-visual__stats">
+                    <div class="mini-stat">
+                      <span class="mini-stat__label">Backend</span>
+                      <span class="mini-stat__val mini-stat__val--blue">Django</span>
+                    </div>
+                    <div class="mini-stat">
+                      <span class="mini-stat__label">Mobile</span>
+                      <span class="mini-stat__val">Flutter</span>
+                    </div>
+                    <div class="mini-stat">
+                      <span class="mini-stat__label">Database</span>
+                      <span class="mini-stat__val mini-stat__val--green">MySQL</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-card__meta">
+                  <span class="project-card__cat">Full-Stack Web &amp; Mobile Platform</span>
+                  <span class="project-badge project-badge--blue">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                    Academic Project
+                  </span>
+                </div>
+
+                <h3 class="project-card__title">MediPaw &ndash; Veterinary Management System</h3>
+
+                <p class="project-card__desc">
+                  Developed a web-based and mobile-supported platform for managing pet healthcare, veterinary appointments, grooming services and pharmacy operations.
+                </p>
+
+                <div class="project-card__highlights">
+                  <h4 class="highlights-heading">Key Highlights</h4>
+                  <ul class="check-list check-list--compact">
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>User authentication &amp; role-based modules</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Appointment booking for veterinary &amp; grooming services</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Product management &amp; order tracking</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>AI-based preliminary disease prediction</span></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="project-card__foot">
+                <div class="tech-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Django</span>
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Bootstrap</span>
+                  <span class="tech-tag">Flutter</span>
+                  <span class="tech-tag">MySQL</span>
+                </div>
+                <button type="button" class="inspect-btn inspect-btn--blue" data-project-id="medipaw">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                  Inspect Full Details
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2: Web Application Security Practice -->
+            <article class="cyber-glass project-card project-card--green reveal">
+              <div>
+                <div class="project-visual">
+                  <div class="project-visual__head">
+                    <span class="project-visual__uri">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m8 2 1.88 1.88" /><path d="M14.12 3.88 16 2" />
+                        <path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1" />
+                        <path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6" />
+                        <path d="M12 20v-9" /><path d="M6.53 9C4.6 8.8 3 7.1 3 5" />
+                        <path d="M6 13H2" /><path d="M3 21c0-2.1 1.7-3.9 3.8-4" />
+                        <path d="M20.97 5c0 2.1-1.6 3.8-3.5 4" /><path d="M22 13h-4" />
+                        <path d="M17.2 17c2.1.1 3.8 1.9 3.8 4" />
+                      </svg>
+                      lab://portswigger-controlled-env
+                    </span>
+                    <span class="visual-tag visual-tag--green">Security Labs</span>
+                  </div>
+                  <div class="project-visual__stats">
+                    <div class="mini-stat">
+                      <span class="mini-stat__label">Proxy</span>
+                      <span class="mini-stat__val mini-stat__val--green">Burp Suite</span>
+                    </div>
+                    <div class="mini-stat">
+                      <span class="mini-stat__label">Recon</span>
+                      <span class="mini-stat__val mini-stat__val--blue">Nmap / Gobuster</span>
+                    </div>
+                    <div class="mini-stat">
+                      <span class="mini-stat__label">Platform</span>
+                      <span class="mini-stat__val">PortSwigger</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="project-card__meta">
+                  <span class="project-card__cat">Security Testing &amp; Lab Research</span>
+                  <span class="project-badge project-badge--green">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                    Hands-On Labs
+                  </span>
+                </div>
+
+                <h3 class="project-card__title">Web Application Security Practice</h3>
+
+                <p class="project-card__desc">
+                  Conducted hands-on security testing across PortSwigger Web Security Academy, vulnerable machines and various practice lab platforms within controlled environments.
+                </p>
+
+                <div class="project-card__highlights">
+                  <h4 class="highlights-heading">Key Highlights</h4>
+                  <ul class="check-list check-list--compact">
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Hands-on web application security testing across PortSwigger labs</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Vulnerability assessment and enumeration on practice machines</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>HTTP request interception, inspection, and testing with Burp Suite</span></li>
+                    <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><span>Directory discovery and web server scanning with Gobuster &amp; Nikto</span></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="project-card__foot">
+                <div class="tech-tags">
+                  <span class="tech-tag">Burp Suite</span>
+                  <span class="tech-tag">Nmap</span>
+                  <span class="tech-tag">Gobuster</span>
+                  <span class="tech-tag">Nikto</span>
+                  <span class="tech-tag">Kali Linux</span>
+                  <span class="tech-tag">Wazuh</span>
+                  <span class="tech-tag">Splunk</span>
+                </div>
+                <button type="button" class="inspect-btn inspect-btn--green" data-project-id="webapp-sec">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>
+                  Inspect Full Details
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications & Training Section -->
+      <section id="certifications" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag"><span class="section-tag__dot"></span>04 // Certifications &amp; Training</span>
+            <h2 class="section-title">Professional Cybersecurity Training</h2>
+            <p class="section-subtitle">
+              Structured hands-on offensive and defensive skill development.
+            </p>
+          </div>
+
+          <div class="cyber-glass cert-card reveal">
+            <div class="cert-card__glow" aria-hidden="true"></div>
+            <div class="cert-card__inner">
+              <div class="cert-card__main">
+                <div class="cert-card__icon">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+                    <circle cx="12" cy="8" r="6" />
+                  </svg>
+                </div>
+                <div>
+                  <span class="cert-status-badge">
+                    <span class="cert-status-dot"></span>
+                    Status: In Progress
+                  </span>
+                  <h3 class="cert-card__title">Offenso Certified Security Professional (OCSP)</h3>
+                  <p class="cert-card__desc">
+                    Practical cybersecurity training covering offensive security methodologies, web application testing, and hands-on lab assessments.
+                  </p>
+                </div>
+              </div>
+
+              <div class="cert-card__meta">
+                <div class="cert-meta-row">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z" />
+                    <path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2" />
+                    <path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2" />
+                    <path d="M10 6h4" /><path d="M10 10h4" /><path d="M10 14h4" /><path d="M10 18h4" />
+                  </svg>
+                  <span>Offenso Hackers Academy</span>
+                </div>
+                <div class="cert-meta-row">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  <span>Duration: 6 Months</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education Section -->
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag"><span class="section-tag__dot"></span>05 // Education</span>
+            <h2 class="section-title">Academic Background</h2>
+            <p class="section-subtitle">
+              Undergraduate foundation in computer applications, software engineering, and networking fundamentals.
+            </p>
+          </div>
+
+          <div class="cyber-glass edu-card reveal">
+            <div class="edu-card__head">
+              <div class="edu-card__main">
+                <div class="icon-box icon-box--blue icon-box--lg">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                    <path d="M22 10v6" />
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="edu-card__degree">Bachelor of Computer Applications (BCA)</h3>
+                  <p class="edu-card__school">Mar Osthatheos College</p>
+                </div>
+              </div>
+
+              <div class="edu-card__meta">
+                <span class="edu-meta-date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M8 2v4" /><path d="M16 2v4" />
+                    <rect width="18" height="18" x="3" y="4" rx="2" />
+                    <path d="M3 10h18" />
+                  </svg>
+                  June 2023 &ndash; May 2026
+                </span>
+                <span class="edu-meta-loc">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Perumpilavu, Kerala
+                </span>
+              </div>
+            </div>
+
+            <ul class="dot-list">
+              <li>
+                <span class="dot-list__bullet"></span>
+                <span>Undergraduate computer applications curriculum covering programming, databases, and networking fundamentals.</span>
+              </li>
+              <li>
+                <span class="dot-list__bullet"></span>
+                <span>Completed MediPaw &ndash; Veterinary Management System using Python, Django, Flutter, and MySQL with full software testing lifecycle.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag"><span class="section-tag__dot"></span>06 // Contact</span>
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">
+              Open to entry-level cybersecurity roles, internships, and security learning collaborations.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="cyber-glass contact-info-card reveal">
+              <h3 class="card-title">Direct Channels</h3>
+              <p class="contact-info-card__sub">
+                Reach out directly via email or phone for opportunities and inquiries.
+              </p>
+
+              <div class="channel-list">
+                <div class="channel-item">
+                  <div class="channel-item__left">
+                    <span class="icon-box icon-box--green">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      </svg>
+                    </span>
+                    <div class="channel-item__text">
+                      <span class="channel-label">Email</span>
+                      <a href="mailto:ak1331899@gmail.com" class="channel-value">ak1331899@gmail.com</a>
+                    </div>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy-target="email" data-copy-value="ak1331899@gmail.com" aria-label="Copy email address">
+                    <svg class="copy-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                    <svg class="check-icon hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+
+                <div class="channel-item">
+                  <div class="channel-item__left">
+                    <span class="icon-box icon-box--blue">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
+                    </span>
+                    <div class="channel-item__text">
+                      <span class="channel-label">Phone</span>
+                      <a href="tel:9072450527" class="channel-value channel-value--blue">9072450527</a>
+                    </div>
+                  </div>
+                  <button type="button" class="copy-btn" data-copy-target="phone" data-copy-value="9072450527" aria-label="Copy phone number">
+                    <svg class="copy-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                    <svg class="check-icon hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00d4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                  </button>
+                </div>
+
+                <div class="channel-item">
+                  <div class="channel-item__left">
+                    <span class="icon-box icon-box--neutral">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#00ff88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                        <circle cx="12" cy="10" r="3" />
+                      </svg>
+                    </span>
+                    <div class="channel-item__text">
+                      <span class="channel-label">Location</span>
+                      <span class="channel-value channel-value--static">Eyyal, Kerala, India</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-cta-row">
+                <a href="mailto:ak1331899@gmail.com" class="btn btn--primary btn--full">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  Email Me
+                </a>
+                <a href="tel:9072450527" class="btn btn--blue btn--full">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  Call Me
+                </a>
+              </div>
+            </div>
+
+            <div class="cyber-glass contact-form-card reveal">
+              <h3 class="card-title">Send a Message</h3>
+              <p class="contact-info-card__sub">
+                Fill out the form below to compose an email directly to
+                <span class="mono-inline">ak1331899@gmail.com</span>.
+              </p>
+
+              <form id="contact-form" class="contact-form">
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="contact-name">Name</label>
+                    <input id="contact-name" name="name" type="text" required placeholder="Your name" />
+                  </div>
+                  <div class="form-field">
+                    <label for="contact-email">Email</label>
+                    <input id="contact-email" name="email" type="email" required placeholder="you@example.com" />
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-subject">Subject</label>
+                  <input id="contact-subject" name="subject" type="text" required placeholder="Opportunity / Collaboration / Inquiry" />
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn--gradient">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                      <path d="m21.854 2.147-10.94 10.939" />
+                    </svg>
+                    Open Email Draft
+                  </button>
+
+                  <button type="button" id="copy-draft-btn" class="copy-draft-btn hidden">
+                    Copy Message Text
+                  </button>
+                </div>
+
+                <p id="form-notice" class="form-notice hidden" role="status">
+                  Your mail client was triggered with this draft. If it did not open automatically, click &ldquo;Copy Message Text&rdquo; or email ak1331899@gmail.com directly.
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="brand__icon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+            </svg>
+          </span>
+          <div>
+            <p class="footer__name">ATHUL KRISHNA</p>
+            <p class="footer__meta">Cybersecurity Student &bull; Eyyal, Kerala, India</p>
+          </div>
+        </div>
+
+        <div class="footer__links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer__icons">
+          <a href="mailto:ak1331899@gmail.com" aria-label="Email Athul Krishna" class="icon-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </a>
+          <a href="tel:9072450527" aria-label="Call Athul Krishna" class="icon-btn icon-btn--blue">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a href="./assets/Athul_Krishna_Resume.pdf" download="Athul_Krishna_Resume.pdf" aria-label="Download Resume PDF" class="icon-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        &copy; <span id="copyright-year">2026</span> ATHUL KRISHNA. Cybersecurity Portfolio.
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </svg>
+    </button>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="cyber-glass modal-panel" id="modal-panel">
+        <div class="modal-head">
+          <div>
+            <span id="modal-category" class="mono-label mono-label--blue"></span>
+            <h3 id="modal-title" class="modal-title"></h3>
+          </div>
+          <button type="button" id="modal-close" class="modal-close" aria-label="Close project details">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <p id="modal-desc" class="modal-desc"></p>
+
+        <div class="modal-section">
+          <h4 class="mono-label mono-label--green">Complete Scope &amp; Features</h4>
+          <ul id="modal-features" class="check-list"></ul>
+        </div>
+
+        <div class="modal-boxes">
+          <div class="modal-box">
+            <div class="modal-box__title modal-box__title--blue">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+              Technologies &amp; Stack
+            </div>
+            <div id="modal-tech" class="modal-tags"></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box__title modal-box__title--green">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              Development Tools / Platforms
+            </div>
+            <div id="modal-tools" class="modal-tags"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
